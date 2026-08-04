@@ -1,0 +1,53 @@
+# 🌊 Smart Flood Detection System
+
+A low-cost flood detection and early warning system designed for flood-prone areas. This project monitors water levels in real time and alerts users when levels become dangerous.
+
+## 🚀 Overview
+
+The system uses a water level sensor connected to a microcontroller (Arduino). As water rises, it triggers:
+
+* **LED indicators** (green, yellow, red) for risk levels
+* **Buzzer alerts** for immediate warning
+* **LCD display** for real-time data
+
+## ⚙️ Features
+
+* Real-time water level monitoring
+* Multi-level alert system
+* Visual + audio warnings
+* Simple and affordable design
+
+## 🧰 Components
+
+* Arduino 
+* Water level sensor
+* LEDs (Green, Yellow, Red)
+* Buzzer
+* LCD (I2C)
+* Jumper wires & power supply
+
+## 🔌 How It Works
+
+1. Sensor detects water level
+2. Microcontroller processes the data
+3. Alerts are triggered based on thresholds
+4. LCD displays current status
+
+## 📦 Applications
+
+* Flood-prone communities
+* Drainage monitoring
+* Early warning systems
+
+## 💡 Future Improvements
+
+* SMS/IoT alerts
+* Mobile app integration
+* Solar-powered system
+
+## 👨‍💻 Author
+
+Michael Nyator
+
+
+This project demonstrates how embedded systems can be used to solve real-world environmental challenges.
